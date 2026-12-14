@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StrengthTemplate version="1" name="室温与800℃示例">
+  <Case>
+    <Value column="0">室温算例</Value>
+    <Value column="1">RT</Value>
+    <Value column="2">0.5</Value>
+    <Value column="3">3611.4</Value>
+    <Value column="4">8</Value>
+    <Value column="5">3</Value>
+    <Value column="6">41</Value>
+    <Value column="7">0.04</Value>
+    <Value column="8">861.3</Value>
+    <Value column="9">1091</Value>
+    <Value column="10">339.2</Value>
+    <Value column="11">0.1</Value>
+    <Value column="12">0.68</Value>
+    <Value column="13">MPa</Value>
+    <Value column="14">mm</Value>
+    <Value column="15">mm</Value>
+    <Value column="16">小数</Value>
+    <Value column="17">1,2,3,4</Value>
+  </Case>
+  <Case>
+    <Value column="0">高温算例</Value>
+    <Value column="1">800 ℃</Value>
+    <Value column="2">0.5</Value>
+    <Value column="3">3611.4</Value>
+    <Value column="4">8</Value>
+    <Value column="5">3</Value>
+    <Value column="6">41</Value>
+    <Value column="7">0.04</Value>
+    <Value column="8">293</Value>
+    <Value column="9">576.3</Value>
+    <Value column="10">94</Value>
+    <Value column="11">0.1</Value>
+    <Value column="12">0.68</Value>
+    <Value column="13">MPa</Value>
+    <Value column="14">mm</Value>
+    <Value column="15">mm</Value>
+    <Value column="16">小数</Value>
+    <Value column="17">1,2,3,4</Value>
+  </Case>
+</StrengthTemplate>
